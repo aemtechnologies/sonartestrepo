@@ -29,3 +29,4 @@ pipeline {                                      // 1 // Defines the start of the
         }                                      // 6 // Ends the 'SonarQube analysis' stage
 
     }                                          // 3 // Ends the stages block
+}
